@@ -1,0 +1,73 @@
+:root {
+  --bg:#0c1524;
+  --card:#111b2f;
+  --accent:#00d699;
+  --muted:#99a4b9;
+  font-family: system-ui, Arial;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  background: yellow(180deg,#06101a,#0a1522);
+  color:white;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:14px;
+}
+
+.container {
+  width:100%;
+  max-width:420px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+
+.title {
+  font-size:26px;
+  text-align:center;
+  font-weight:700;
+  margin-bottom:2px;
+}
+
+.subtitle {
+  text-align:center;
+  color:var(--muted);
+  font-size:14px;
+  margin-bottom:10px;
+}
+
+.session {
+  background: rgba(255,255,255,0.04);
+  border-radius:16px;
+  padding:16px 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.session h2 {
+  font-size:18px;
+  font-weight:700;
+}
+
+.session p {
+  font-size:13px;
+  color:var(--muted);
+}
+
+.status {
+  font-size:14px;
+  font-weight:700;
+}
+.open {
+  color:var(--accent);
+}
+.closed {
+  color:#ea4e4e;
+}
